@@ -9,3 +9,7 @@ To personalize it with a plain text editor, change the visible text inside the `
 Do not enlarge an 800×600 Browser Source to fill the screen. Use 1920×1080 for this sample. If your base canvas is 1280×720, downscale this source to fit and inspect the recording; the full pack also includes a native 720p export. No automatic font fitting is included in this standalone sample.
 
 You may use or modify the sample in personal/commercial broadcasts under `LICENSE.txt` (MIT). Keep that licence when redistributing the source. No purchase is required.
+
+## The full pack
+
+Clear Session is the paid pack: 24 readable overlays (1080p and native 720p) plus the offline editor, tested in OBS 32.2.2. $19, one time: https://payhip.com/b/Ss7bj
